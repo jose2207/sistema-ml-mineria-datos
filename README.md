@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema ML CSV Profesional
 
 Sistema web para subir archivos `.csv` y generar automáticamente análisis de minería de datos.
@@ -78,3 +79,7 @@ Para clasificación, la columna objetivo debe tener clases discretas, por ejempl
 - clase: A / B / C
 
 Si el CSV solo tiene variables numéricas sin objetivo, se puede usar principalmente la parte de segmentación.
+=======
+# sistema-ml-mineria-datos
+Sistema de minería de datos con Machine Learning, EDA y clustering
+>>>>>>> 42d7aa8837b14700affd14f01796724d55ad0a6b
