@@ -1,0 +1,13 @@
+flask
+flask-cors
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+xgboost
+python-docx
+reportlab
+nbformat
+openpyxl
+joblib

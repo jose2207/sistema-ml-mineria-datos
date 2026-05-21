@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vite --host 0.0.0.0","build":"vite build","preview":"vite preview"},"dependencies":{"@vitejs/plugin-react":"latest","lucide-react":"latest","plotly.js":"^3.5.1","plotly.js-dist-min":"latest","react":"latest","react-dom":"latest","react-plotly.js":"^2.6.0","vite":"latest"},"devDependencies":{"autoprefixer":"latest","postcss":"latest","tailwindcss":"latest"}}
